@@ -17,13 +17,14 @@ const STEPS = [
   { id: 5, label: 'Preparing your final meal plan…'        },
 ]
 
-/* Delays (ms) at which each step becomes "done" while loading */
-const STEP_DELAYS = [400, 900, 1500, 2200, 3100]
+/* Minimum duration (ms) to keep the progress checklist visible so steps animate cleanly */
+const MIN_PROGRESS_MS = 2100
 
 export default function Home() {
   const [loading,      setLoading]      = useState(false)
   const [planData,     setPlanData]     = useState(null)
   const [error,        setError]        = useState('')
+  const [saveWarning,  setSaveWarning]  = useState('')
   const [foods,        setFoods]        = useState(null)
   const [formResetKey, setFormResetKey] = useState(0)
   const [doneSteps,    setDoneSteps]    = useState([])   // ids of completed steps
@@ -71,8 +72,10 @@ export default function Home() {
   async function handleGenerate({ weight, state, dietType, mealsPerDay, supplements }) {
     if (loading) return
     setError('')
+    setSaveWarning('')
     setLoading(true)
     setPlanData(null)
+    const startedAt = Date.now()
 
     try {
       let db = foods
@@ -81,10 +84,17 @@ export default function Home() {
         setFoods(db)
       }
       const plan = generate7DayPlan(weight, state, dietType, mealsPerDay, db, supplements || [])
+      const elapsed = Date.now() - startedAt
+      if (elapsed < MIN_PROGRESS_MS) {
+        await new Promise(resolve => setTimeout(resolve, MIN_PROGRESS_MS - elapsed))
+      }
       setPlanData({ plan, foods: db })
       if (auth.user) {
         saveMealPlan({ user: auth.user, weight, state, dietType, mealsPerDay, plan })
-          .catch(saveErr => console.error('Failed to save meal plan:', saveErr))
+          .catch(saveErr => {
+            console.error('Failed to save meal plan:', saveErr)
+            setSaveWarning('Your plan was generated, but we could not save it to your account. You can still download the PDF.')
+          })
       }
       setTimeout(() => resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150)
     } catch (err) {
@@ -97,6 +107,7 @@ export default function Home() {
 
   function handleStartNewPlan() {
     setError('')
+    setSaveWarning('')
     setLoading(false)
     setPlanData(null)
     setFormResetKey(key => key + 1)
@@ -191,6 +202,7 @@ export default function Home() {
               foods={planData.foods}
               user={auth.user}
               isFirebaseConfigured={auth.isFirebaseConfigured}
+              saveWarning={saveWarning}
               onStartNewPlan={handleStartNewPlan}
             />
           </div>

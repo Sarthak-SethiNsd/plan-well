@@ -32,11 +32,13 @@ Plan Well is a professional, personalized 7-day meal planning application tailor
   - Specify whether label values are per serving or per 100 g; if per 100 g, provide the serving size in grams.
   - The planner adjusts whole-food protein quantities (Soya Chunks, Paneer, Tofu, Eggs, Non-Veg) to account for the supplement, keeping the overall plan balanced.
 - **Interactive Progress Checklist:** A visual, animated step-by-step checklist is shown while the plan is being generated.
+- **7-Day Grocery List:** Automatically aggregates all ingredients across the 7-day plan by category (Proteins, Dals & Legumes, Dairy, Grains & Cereals, Fruits, Supplements, Regional & Other) with copy-to-clipboard support, saved-plan viewing, and a dedicated PDF page.
+- **Resilient Food Database:** Fetches live nutrition data from Google Sheets with an 8-second timeout and automatically falls back to a bundled 115-item local dataset (`data/foodsFallback.json`) if offline or unavailable.
 - **User Dashboard & Archive:**
   - Google Sign-In with automated user profile creation.
-  - Automatic cloud archiving of generated plans for signed-in users.
-  - History browsing and deletion support.
-- **Downloadable PDF Reports:** Generates professional, shareable nutrition report sheets featuring personalized summary cards, a structured daily breakdown, and a consolidated Meal Nutrition Summary.
+  - Automatic cloud archiving of generated plans for signed-in users (with non-blocking error notices if offline).
+  - History browsing, grocery list inspection, PDF export, and deletion support.
+- **Downloadable PDF Reports:** Generates professional, shareable nutrition report sheets featuring personalized summary cards (including Weight and State/UT), a structured daily breakdown, a 7-Day Weekly Grocery List, and a consolidated Food Reference Index.
 - **Feedback Submission:** Signed-in users can submit ratings and written feedback from within the application.
 
 ---
@@ -56,17 +58,20 @@ Plan Well is a professional, personalized 7-day meal planning application tailor
 
 ```text
 ├── components/          # Reusable React components (Auth, Input Form, Results View)
-├── data/                # Project data files (static JSON content)
-├── lib/                 # Core business logic (Planner, PDF generation, Firebase configs)
+├── data/                # Static JSON data (about content & bundled fallback food database)
+├── lib/                 # Core business logic (Planner, Grocery List, PDF generation, Firebase)
 │   ├── firebase.js      # Firebase authentication, user, and Firestore methods
-│   ├── generatePDF.js   # PDF report styling, layouts, and print options
-│   └── planner.js       # Target calculation & 6-stage heuristic planning engine
+│   ├── generatePDF.js   # PDF report styling, layouts, grocery list, and print options
+│   └── planner.js       # Target calculation, 6-stage engine, CSV parser, & grocery builder
 ├── pages/               # Next.js page routes (index, about, my-plans)
 │   ├── index.js         # Landing / main workspace view
 │   ├── about.js         # Informational / static content
 │   └── my-plans.js      # Dashboard page for retrieving/managing saved plans
 ├── public/              # Static assets, fonts, icons
-└── styles/              # Global stylesheets and modular component CSS files
+├── styles/              # Global stylesheets and modular component CSS files
+├── tests/               # Node built-in unit tests for planner & grocery list logic
+├── firestore.rules      # Cloud Firestore security rules for users, mealPlans, and feedback
+└── firestore.indexes.json # Cloud Firestore composite index definitions
 ```
 
 ---
@@ -116,12 +121,25 @@ npm run dev
 
 The application runs locally at `http://localhost:3000`.
 
-### Production Build
+### Production Build, Linting & Tests
+To run the unit test suite:
+```bash
+npm test
+```
+
+To run Next.js linting:
+```bash
+npm run lint
+```
+
 To test the production build locally:
 ```bash
 npm run build
 npm run start
 ```
+
+### Firebase Security Rules & Indexes
+Deploy the included `firestore.rules` and `firestore.indexes.json` to your Firebase project so users can only access their own `users`, `mealPlans`, and `feedback` documents and the `mealPlans` history query (`userId` + `createdAt`) is indexed.
 
 ---
 

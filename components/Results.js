@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { saveFeedback } from '../lib/firebase'
+import { buildGroceryList } from '../lib/planner'
 import styles from '../styles/Results.module.css'
 
 function fmt(n) {
@@ -77,18 +78,77 @@ function DayCard({ day }) {
   )
 }
 
+function GroceryListSection({ plan, foods }) {
+  const [copied, setCopied] = useState(false)
+  const grocery = buildGroceryList(plan.weeklyPlan, foods)
+
+  if (!grocery.categories.length) return null
+
+  async function handleCopy() {
+    const lines = ['Plan Well — 7-Day Grocery List', '']
+    for (const group of grocery.categories) {
+      lines.push(`${group.category}:`)
+      for (const item of group.items) {
+        lines.push(`  - ${item.name}: ${item.formattedQty} (${item.daysCount}d)`)
+      }
+      lines.push('')
+    }
+    try {
+      await navigator.clipboard.writeText(lines.join('\n'))
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      // Clipboard API unavailable in restricted contexts
+    }
+  }
+
+  return (
+    <div className={styles.groceryCard}>
+      <div className={styles.groceryHeader}>
+        <div>
+          <h3 className={styles.sectionTitle}>🛒 7-Day Grocery List</h3>
+          <p className={styles.grocerySub}>
+            {grocery.totalItems} unique items aggregated across your 7-day plan (cooked/ready-to-eat weights).
+          </p>
+        </div>
+        <button type="button" className={styles.copyListBtn} onClick={handleCopy}>
+          {copied ? '✓ Copied!' : '📋 Copy List'}
+        </button>
+      </div>
+
+      <div className={styles.groceryGrid}>
+        {grocery.categories.map(group => (
+          <div key={group.category} className={styles.groceryGroup}>
+            <h4 className={styles.groceryGroupTitle}>{group.category}</h4>
+            <ul className={styles.groceryItems}>
+              {group.items.map(item => (
+                <li key={`${group.category}-${item.name}`} className={styles.groceryItemRow}>
+                  <span className={styles.groceryItemName}>{item.name}</span>
+                  <span className={styles.groceryItemQty}>{item.formattedQty}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
 function FoodReferenceTable({ plan, foods }) {
   const usedFoods = new Set()
   plan.weeklyPlan.forEach(day => day.meals.forEach(meal => meal.items.forEach(item => usedFoods.add(item.name))))
   const rows = [...usedFoods].sort().map(name => {
-    const f = foods[name]
+    const f = foods?.[name]
     if (!f) return null
     return { name, unit: f.serving.includes('ml') ? '100ml' : '100g', ...f }
   }).filter(Boolean)
 
+  if (!rows.length) return null
+
   return (
     <div className={styles.refTableSection}>
-      <h3 className={styles.sectionTitle}>📋 Food Reference</h3>
+      <h3 className={`${styles.sectionTitle} ${styles.refTableTitle}`}>📋 Food Reference</h3>
       <p className={styles.refTableNote}>All nutritional values used in your plan, per 100g or 100ml.</p>
       <div className={styles.tableWrapper}>
         <table className={styles.refTable}>
@@ -156,9 +216,11 @@ function FeedbackForm({ user, isFirebaseConfigured }) {
       {isFirebaseConfigured && !user && (
         <p className={styles.feedbackNotice}>Please sign in with Google before submitting feedback.</p>
       )}
-      <div className={styles.stars}>
+      <div className={styles.stars} role="group" aria-label="Rating">
         {[1,2,3,4,5].map(s => (
           <button key={s} type="button"
+            aria-label={`Rate ${s} star${s > 1 ? 's' : ''}`}
+            aria-pressed={s <= rating}
             className={`${styles.star} ${s<=(hovered||rating) ? styles.starActive : ''}`}
             onMouseEnter={() => setHovered(s)} onMouseLeave={() => setHovered(0)}
             onClick={() => setRating(s)}>★</button>
@@ -175,18 +237,21 @@ function FeedbackForm({ user, isFirebaseConfigured }) {
   )
 }
 
-export default function Results({ plan, foods, user, isFirebaseConfigured, onStartNewPlan }) {
+export default function Results({ plan, foods, user, isFirebaseConfigured, saveWarning, onStartNewPlan }) {
   const { inputs, nutritionTargets, weeklyPlan, weeklySummary } = plan
   const [downloading, setDownloading] = useState(false)
+  const [pdfError, setPdfError] = useState('')
 
   async function handleDownload() {
     if (downloading) return
     setDownloading(true)
+    setPdfError('')
     try {
       const { generateMealPlanPDF } = await import('../lib/generatePDF')
       await generateMealPlanPDF(plan, foods)
     } catch (err) {
       console.error('PDF generation failed:', err)
+      setPdfError('We could not generate the PDF right now. Please try again.')
     } finally {
       setDownloading(false)
     }
@@ -244,13 +309,23 @@ export default function Results({ plan, foods, user, isFirebaseConfigured, onSta
         })}
       </div>
 
+      {saveWarning && (
+        <div className={styles.saveWarning} role="status">
+          <span>⚠️</span>
+          <p>{saveWarning}</p>
+        </div>
+      )}
+
       <div className={styles.reEvalNote}>
         <span className={styles.reEvalIcon}>⚠️</span>
         <p>If your weight has reduced by approximately <strong>2kg or more</strong> since starting this plan, re-generate with your updated weight for better accuracy.</p>
       </div>
 
+      <GroceryListSection plan={plan} foods={foods} />
       <FoodReferenceTable plan={plan} foods={foods} />
       <FeedbackForm user={user} isFirebaseConfigured={isFirebaseConfigured} />
+
+      {pdfError && <p className={styles.pdfError} role="alert">{pdfError}</p>}
 
       <div className={styles.actionButtons}>
         <button type="button" className={styles.newPlanBtn} onClick={onStartNewPlan}>Start New Plan</button>

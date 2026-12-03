@@ -1,7 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Head from 'next/head'
+import Link from 'next/link'
 import AuthNav from '../components/AuthNav'
 import { deleteMealPlan, getMealPlans } from '../lib/firebase'
+import { buildGroceryList } from '../lib/planner'
 import { useAuth } from '../lib/useAuth'
 import homeStyles from '../styles/Home.module.css'
 import styles from '../styles/MyPlans.module.css'
@@ -31,8 +33,30 @@ function SavedPlanDetails({ savedPlan }) {
     return <p className={styles.emptyText}>This saved plan could not be displayed.</p>
   }
 
+  const grocery = buildGroceryList(plan.weeklyPlan)
+
   return (
     <div className={styles.detailStack}>
+      {grocery.categories.length > 0 && (
+        <section className={styles.detailDay}>
+          <h3>🛒 7-Day Grocery List ({grocery.totalItems} items)</h3>
+          <div className={styles.groceryGrid}>
+            {grocery.categories.map(group => (
+              <div key={group.category} className={styles.groceryGroup}>
+                <h4>{group.category}</h4>
+                <div className={styles.detailFoods}>
+                  {group.items.map(item => (
+                    <div key={`${group.category}-${item.name}`} className={styles.detailFoodRow}>
+                      <span>{item.name}</span>
+                      <strong>{item.formattedQty}</strong>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
       {plan.weeklyPlan.map(day => (
         <section key={day.day} className={styles.detailDay}>
           <h3>Day {day.day}</h3>
@@ -68,6 +92,17 @@ export default function MyPlans() {
   const [selectedPlan, setSelectedPlan] = useState(null)
   const [deletingId, setDeletingId]           = useState('')
   const [downloadingPlanId, setDownloadingPlanId] = useState('')
+  const closeBtnRef = useRef(null)
+
+  useEffect(() => {
+    if (!selectedPlan) return undefined
+    closeBtnRef.current?.focus()
+    function handleKeyDown(event) {
+      if (event.key === 'Escape') setSelectedPlan(null)
+    }
+    document.addEventListener('keydown', handleKeyDown)
+    return () => document.removeEventListener('keydown', handleKeyDown)
+  }, [selectedPlan])
 
   useEffect(() => {
     if (auth.loading) return
@@ -119,12 +154,14 @@ export default function MyPlans() {
   async function handleDownloadPDF(savedPlan) {
     if (downloadingPlanId) return
     setDownloadingPlanId(savedPlan.id)
+    setError('')
     try {
       const { generateMealPlanPDF } = await import('../lib/generatePDF')
       // Saved plans don't carry the foods DB, so the reference table is omitted.
       await generateMealPlanPDF(savedPlan.plan, null)
     } catch (err) {
       console.error('PDF generation failed:', err)
+      setError('We could not generate the PDF for that meal plan. Please try again.')
     } finally {
       setDownloadingPlanId('')
     }
@@ -141,10 +178,10 @@ export default function MyPlans() {
       <div className={homeStyles.page}>
         <header className={homeStyles.header}>
           <div className={homeStyles.headerInner}>
-            <a href="/" className={homeStyles.logo}>
+            <Link href="/" className={homeStyles.logo}>
               <span className={homeStyles.logoIcon}>🥗</span>
               <span className={homeStyles.logoText}>Plan Well</span>
-            </a>
+            </Link>
             <AuthNav
               user={auth.user}
               loading={auth.loading}
@@ -211,7 +248,15 @@ export default function MyPlans() {
         </main>
 
         {selectedPlan && (
-          <div className={styles.modalBackdrop} role="dialog" aria-modal="true" aria-label="Saved meal plan details">
+          <div
+            className={styles.modalBackdrop}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Saved meal plan details"
+            onClick={event => {
+              if (event.target === event.currentTarget) setSelectedPlan(null)
+            }}
+          >
             <div className={styles.modal}>
               <div className={styles.modalHeader}>
                 <div>
@@ -227,7 +272,7 @@ export default function MyPlans() {
                   >
                     {downloadingPlanId === selectedPlan.id ? 'Generating...' : '📄 Download PDF'}
                   </button>
-                  <button type="button" className={styles.closeBtn} onClick={() => setSelectedPlan(null)}>Close</button>
+                  <button ref={closeBtnRef} type="button" className={styles.closeBtn} onClick={() => setSelectedPlan(null)}>Close</button>
                 </div>
               </div>
               <SavedPlanDetails savedPlan={selectedPlan} />

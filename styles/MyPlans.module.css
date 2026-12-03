@@ -42,6 +42,9 @@
 .detailFoodRow span { overflow-wrap:anywhere; }
 .detailFoodRow strong { white-space:nowrap; }
 .detailMacros { background:#f7f1e8; border-top:1px solid #eee8df; color:var(--text-soft); font-size:0.82rem; font-weight:700; line-height:1.5; padding:10px 14px; }
+.groceryGrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+.groceryGroup { background:var(--meal-card); border:1px solid #e7e2d9; border-radius:10px; overflow:hidden; }
+.groceryGroup h4 { padding:10px 14px; background:#fff; border-bottom:1px solid #eee8df; font-size:0.8rem; font-weight:800; text-transform:uppercase; letter-spacing:0.04em; color:var(--accent); }
 
 @media(max-width:700px) {
   .pageShell { width:calc(100vw - 32px); max-width:calc(100vw - 32px); padding:28px 0 60px; }

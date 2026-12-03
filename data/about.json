@@ -39,6 +39,7 @@
         "State and Union Territory based recommendations",
         "Configurable meals per day",
         "Optional protein supplement integration",
+        "Categorized 7-day grocery list with copy-to-clipboard",
         "Weekly nutritional summary",
         "Google Authentication",
         "Automatic cloud saving using Firebase",

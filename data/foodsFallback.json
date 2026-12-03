@@ -1,0 +1,1152 @@
+{
+  "Cooked White Rice": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 130,
+    "protein": 2.69,
+    "carbs": 28.17,
+    "fat": 0.28,
+    "fibre": 0.4,
+    "serving": "100 g"
+  },
+  "Whole Wheat Roti (Ready to eat)": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 299,
+    "protein": 7.9,
+    "carbs": 46.4,
+    "fat": 9.2,
+    "fibre": 9.7,
+    "serving": "100 g"
+  },
+  "Cooked Oats": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 71,
+    "protein": 2.54,
+    "carbs": 12,
+    "fat": 1.52,
+    "fibre": 1.7,
+    "serving": "100 g"
+  },
+  "Plain Cooked Poha": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 130,
+    "protein": 2.5,
+    "carbs": 25,
+    "fat": 1.5,
+    "fibre": 1.7,
+    "serving": "100g"
+  },
+  "Paneer(Indian Cottage Cheese)": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 265,
+    "protein": 18.3,
+    "carbs": 1.2,
+    "fat": 20.8,
+    "fibre": 0,
+    "serving": "100g"
+  },
+  "Low Fat Paneer": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 170,
+    "protein": 25,
+    "carbs": 6,
+    "fat": 4,
+    "fibre": 0,
+    "serving": "100g"
+  },
+  "Whole Milk": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 61,
+    "protein": 3.15,
+    "carbs": 4.8,
+    "fat": 3.25,
+    "fibre": 0,
+    "serving": "100 ml"
+  },
+  "Plain Curd (Dahi)": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 61,
+    "protein": 3.47,
+    "carbs": 4.66,
+    "fat": 3.25,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Plain Buttermilk": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 40,
+    "protein": 3.31,
+    "carbs": 4.79,
+    "fat": 0.88,
+    "fibre": 0,
+    "serving": "100 ml"
+  },
+  "Firm Tofu": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 144,
+    "protein": 17.27,
+    "carbs": 2.78,
+    "fat": 8.72,
+    "fibre": 2.3,
+    "serving": "100 g"
+  },
+  "Cooked Soy Chunks (TVP)": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 116,
+    "protein": 17,
+    "carbs": 9,
+    "fat": 0.5,
+    "fibre": 5,
+    "serving": "100g"
+  },
+  "Cooked Moong Dal": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 105,
+    "protein": 7.02,
+    "carbs": 19.15,
+    "fat": 0.38,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Cooked Toor Dal": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 121,
+    "protein": 6.76,
+    "carbs": 23.25,
+    "fat": 0.38,
+    "fibre": 6.7,
+    "serving": "100 g"
+  },
+  "Cooked Masoor Dal": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 116,
+    "protein": 9.02,
+    "carbs": 20.13,
+    "fat": 0.38,
+    "fibre": 7.9,
+    "serving": "100 g"
+  },
+  "Cooked Chana Dal": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 120,
+    "protein": 6.8,
+    "carbs": 20.1,
+    "fat": 1.3,
+    "fibre": 7.8,
+    "serving": "100g"
+  },
+  "Cooked Rajma (Kidney Beans)": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 127,
+    "protein": 8.67,
+    "carbs": 22.8,
+    "fat": 0.5,
+    "fibre": 6.4,
+    "serving": "100 g"
+  },
+  "Cooked Chole (Chickpeas)": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 164,
+    "protein": 8.86,
+    "carbs": 27.42,
+    "fat": 2.59,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Cooked Black Chana": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 164,
+    "protein": 8.9,
+    "carbs": 27.4,
+    "fat": 2.6,
+    "fibre": 7.6,
+    "serving": "100g"
+  },
+  "Raw Peanuts": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 587,
+    "protein": 24.35,
+    "carbs": 21.26,
+    "fat": 49.66,
+    "fibre": 8.4,
+    "serving": "100 g"
+  },
+  "Raw Almonds": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 579,
+    "protein": 21.15,
+    "carbs": 21.55,
+    "fat": 49.93,
+    "fibre": 12.5,
+    "serving": "100 g"
+  },
+  "Raw Walnuts": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 654,
+    "protein": 15.23,
+    "carbs": 13.71,
+    "fat": 65.21,
+    "fibre": 6.7,
+    "serving": "100 g"
+  },
+  "Raw Banana": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 89,
+    "protein": 1.09,
+    "carbs": 22.84,
+    "fat": 0.33,
+    "fibre": 2.6,
+    "serving": "100 g"
+  },
+  "Raw Apple": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 52,
+    "protein": 0.26,
+    "carbs": 13.81,
+    "fat": 0.17,
+    "fibre": 2.4,
+    "serving": "100 g"
+  },
+  "Raw Orange": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 47,
+    "protein": 0.94,
+    "carbs": 11.75,
+    "fat": 0.12,
+    "fibre": 2.4,
+    "serving": "100 g"
+  },
+  "Raw Guava": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 68,
+    "protein": 2.55,
+    "carbs": 14.32,
+    "fat": 0.95,
+    "fibre": 5.4,
+    "serving": "100 g"
+  },
+  "Boiled Potato": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 87,
+    "protein": 1.87,
+    "carbs": 20.13,
+    "fat": 0.1,
+    "fibre": 1.8,
+    "serving": "100 g"
+  },
+  "Boiled Sweet Potato": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 90,
+    "protein": 2.01,
+    "carbs": 20.71,
+    "fat": 0.15,
+    "fibre": 3.3,
+    "serving": "100 g"
+  },
+  "Sattu Flour": {
+    "category": "Common Vegetarian",
+    "state": "All India",
+    "calories": 387,
+    "protein": 22.39,
+    "carbs": 57.82,
+    "fat": 6.69,
+    "fibre": 10.8,
+    "serving": "100 g"
+  },
+  "Whole Egg (Boiled)": {
+    "category": "Common Non-Vegetarian",
+    "state": "All India",
+    "calories": 155,
+    "protein": 12.58,
+    "carbs": 1.12,
+    "fat": 10.61,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Cooked Skinless Chicken Breast": {
+    "category": "Common Non-Vegetarian",
+    "state": "All India",
+    "calories": 165,
+    "protein": 31.02,
+    "carbs": 0,
+    "fat": 3.57,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Cooked Chicken Thigh": {
+    "category": "Common Non-Vegetarian",
+    "state": "All India",
+    "calories": 209,
+    "protein": 26,
+    "carbs": 0,
+    "fat": 10.9,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Cooked Fish": {
+    "category": "Common Non-Vegetarian",
+    "state": "All India",
+    "calories": 136,
+    "protein": 23,
+    "carbs": 0,
+    "fat": 4.8,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Cooked Tuna": {
+    "category": "Common Non-Vegetarian",
+    "state": "All India",
+    "calories": 116,
+    "protein": 25.51,
+    "carbs": 0,
+    "fat": 0.82,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Cooked Mutton": {
+    "category": "Common Non-Vegetarian",
+    "state": "All India",
+    "calories": 258,
+    "protein": 25.6,
+    "carbs": 0,
+    "fat": 16.5,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Cooked Prawns": {
+    "category": "Common Non-Vegetarian",
+    "state": "All India",
+    "calories": 99,
+    "protein": 24,
+    "carbs": 0.2,
+    "fat": 0.3,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Plain Dhokla": {
+    "category": "State Vegetarian",
+    "state": "Gujarat",
+    "calories": 160,
+    "protein": 8,
+    "carbs": 25,
+    "fat": 3.5,
+    "fibre": 4,
+    "serving": "100g"
+  },
+  "Handvo": {
+    "category": "State Vegetarian",
+    "state": "Gujarat",
+    "calories": 210,
+    "protein": 9,
+    "carbs": 28,
+    "fat": 7,
+    "fibre": 5,
+    "serving": "100 g"
+  },
+  "Muthia": {
+    "category": "State Vegetarian",
+    "state": "Gujarat",
+    "calories": 180,
+    "protein": 6,
+    "carbs": 30,
+    "fat": 4,
+    "fibre": 5,
+    "serving": "100 g"
+  },
+  "Patra": {
+    "category": "State Vegetarian",
+    "state": "Gujarat",
+    "calories": 170,
+    "protein": 6,
+    "carbs": 25,
+    "fat": 5,
+    "fibre": 6,
+    "serving": "100 g"
+  },
+  "Dal Makhani": {
+    "category": "State Vegetarian",
+    "state": "Punjab",
+    "calories": 120,
+    "protein": 4.67,
+    "carbs": 13.3,
+    "fat": 5.33,
+    "fibre": 2,
+    "serving": "100 g"
+  },
+  "Paneer Bhurji": {
+    "category": "State Vegetarian",
+    "state": "Punjab",
+    "calories": 299,
+    "protein": 15.86,
+    "carbs": 22.46,
+    "fat": 15.52,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Sarson Ka Saag": {
+    "category": "State Vegetarian",
+    "state": "Punjab",
+    "calories": 89,
+    "protein": 4.1,
+    "carbs": 8.79,
+    "fat": 4.33,
+    "fibre": 3,
+    "serving": "100 g"
+  },
+  "Laal Maas": {
+    "category": "State Non-Vegetarian",
+    "state": "Punjab",
+    "calories": 143,
+    "protein": 13.6,
+    "carbs": 3.9,
+    "fat": 7.8,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Chicken Tikka": {
+    "category": "State Non-Vegetarian",
+    "state": "Punjab",
+    "calories": 179,
+    "protein": 25,
+    "carbs": 2,
+    "fat": 7,
+    "fibre": 0.3,
+    "serving": "100 g"
+  },
+  "Gatte Ki Sabzi": {
+    "category": "State Vegetarian",
+    "state": "Rajasthan",
+    "calories": 145,
+    "protein": 6.5,
+    "carbs": 14,
+    "fat": 7.5,
+    "fibre": 2.5,
+    "serving": "100 g"
+  },
+  "Panchmel Dal": {
+    "category": "State Vegetarian",
+    "state": "Rajasthan",
+    "calories": 145,
+    "protein": 8.6,
+    "carbs": 19.17,
+    "fat": 4.31,
+    "fibre": 7.5,
+    "serving": "100 g"
+  },
+  "Bajra Khichdi (Cooked)": {
+    "category": "State Vegetarian",
+    "state": "Rajasthan",
+    "calories": 119,
+    "protein": 3.51,
+    "carbs": 23.37,
+    "fat": 1,
+    "fibre": 1.3,
+    "serving": "100 g"
+  },
+  "Rajasthani Laal Maas": {
+    "category": "State Non-Vegetarian",
+    "state": "Rajasthan",
+    "calories": 182,
+    "protein": 14.1,
+    "carbs": 4.2,
+    "fat": 12,
+    "fibre": 0.7,
+    "serving": "100 g"
+  },
+  "Jungli Maas": {
+    "category": "State Non-Vegetarian",
+    "state": "Rajasthan",
+    "calories": 182,
+    "protein": 14.1,
+    "carbs": 4.2,
+    "fat": 12,
+    "fibre": 0.7,
+    "serving": "100 g"
+  },
+  "Pithla": {
+    "category": "State Vegetarian",
+    "state": "Maharashtra",
+    "calories": 125,
+    "protein": 5.5,
+    "carbs": 12,
+    "fat": 6,
+    "fibre": 2.5,
+    "serving": "100 g"
+  },
+  "Usal": {
+    "category": "State Vegetarian",
+    "state": "Maharashtra",
+    "calories": 105,
+    "protein": 7.02,
+    "carbs": 19.15,
+    "fat": 0.38,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Matki Usal (Sprouted Moth Beans)": {
+    "category": "State Vegetarian",
+    "state": "Maharashtra",
+    "calories": 105,
+    "protein": 7.02,
+    "carbs": 19.15,
+    "fat": 0.38,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Kolhapuri Chicken Curry": {
+    "category": "State Non-Vegetarian",
+    "state": "Maharashtra",
+    "calories": 143,
+    "protein": 13.6,
+    "carbs": 3.9,
+    "fat": 7.8,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Chicken Sukka (Dry Chicken Curry)": {
+    "category": "State Non-Vegetarian",
+    "state": "Maharashtra",
+    "calories": 179,
+    "protein": 25,
+    "carbs": 2,
+    "fat": 7,
+    "fibre": 0.3,
+    "serving": "100 g"
+  },
+  "Plain Idli": {
+    "category": "State Vegetarian",
+    "state": "Tamil Nadu",
+    "calories": 146,
+    "protein": 4.5,
+    "carbs": 29,
+    "fat": 0.7,
+    "fibre": 1.4,
+    "serving": "100 g"
+  },
+  "Plain Dosa": {
+    "category": "State Vegetarian",
+    "state": "Tamil Nadu",
+    "calories": 196,
+    "protein": 5.2,
+    "carbs": 30.9,
+    "fat": 5.9,
+    "fibre": 1.8,
+    "serving": "100 g"
+  },
+  "Adai Dosa": {
+    "category": "State Vegetarian",
+    "state": "Tamil Nadu",
+    "calories": 220,
+    "protein": 9,
+    "carbs": 30,
+    "fat": 7,
+    "fibre": 5,
+    "serving": "100 g"
+  },
+  "Chickpea Sundal": {
+    "category": "State Vegetarian",
+    "state": "Tamil Nadu",
+    "calories": 164,
+    "protein": 8.86,
+    "carbs": 27.42,
+    "fat": 2.59,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Chicken Chettinad Curry": {
+    "category": "State Non-Vegetarian",
+    "state": "Tamil Nadu",
+    "calories": 143,
+    "protein": 13.6,
+    "carbs": 3.9,
+    "fat": 7.8,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Kadala Curry (Black Chickpeas)": {
+    "category": "State Vegetarian",
+    "state": "Kerala",
+    "calories": 164,
+    "protein": 8.86,
+    "carbs": 27.42,
+    "fat": 2.59,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Plain Appam": {
+    "category": "State Vegetarian",
+    "state": "Kerala",
+    "calories": 190,
+    "protein": 3.5,
+    "carbs": 35,
+    "fat": 4.5,
+    "fibre": 1.5,
+    "serving": "100 g"
+  },
+  "Kerala Avial": {
+    "category": "State Vegetarian",
+    "state": "Kerala",
+    "calories": 110,
+    "protein": 2.5,
+    "carbs": 12,
+    "fat": 6,
+    "fibre": 4,
+    "serving": "100 g"
+  },
+  "Meen Moilee": {
+    "category": "State Non-Vegetarian",
+    "state": "Kerala",
+    "calories": 117,
+    "protein": 12.7,
+    "carbs": 4.1,
+    "fat": 5.2,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Ghugni (Yellow Pea Curry)": {
+    "category": "State Vegetarian",
+    "state": "West Bengal",
+    "calories": 164,
+    "protein": 8.86,
+    "carbs": 27.42,
+    "fat": 2.59,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Cholar Dal": {
+    "category": "State Vegetarian",
+    "state": "West Bengal",
+    "calories": 118,
+    "protein": 8.34,
+    "carbs": 21.1,
+    "fat": 0.39,
+    "fibre": 8.3,
+    "serving": "100 g"
+  },
+  "Macher Jhol": {
+    "category": "State Non-Vegetarian",
+    "state": "West Bengal",
+    "calories": 117,
+    "protein": 12.7,
+    "carbs": 4.1,
+    "fat": 5.2,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Pesarattu (Green Gram Dosa)": {
+    "category": "State Vegetarian",
+    "state": "Andhra Pradesh",
+    "calories": 196,
+    "protein": 5.2,
+    "carbs": 30.9,
+    "fat": 5.9,
+    "fibre": 1.8,
+    "serving": "100 g"
+  },
+  "Gongura Dal (Sorrel Leaf Dal)": {
+    "category": "State Vegetarian",
+    "state": "Andhra Pradesh",
+    "calories": 145,
+    "protein": 8.6,
+    "carbs": 19.17,
+    "fat": 4.31,
+    "fibre": 7.5,
+    "serving": "100 g"
+  },
+  "Chicken Curry": {
+    "category": "State Non-Vegetarian",
+    "state": "Andhra Pradesh",
+    "calories": 143,
+    "protein": 13.6,
+    "carbs": 3.9,
+    "fat": 7.8,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Ragi Mudde": {
+    "category": "State Vegetarian",
+    "state": "Karnataka",
+    "calories": 119,
+    "protein": 3.51,
+    "carbs": 23.67,
+    "fat": 1,
+    "fibre": 1.3,
+    "serving": "100 g"
+  },
+  "Kosambari": {
+    "category": "State Vegetarian",
+    "state": "Karnataka",
+    "calories": 105,
+    "protein": 7.02,
+    "carbs": 19.15,
+    "fat": 0.38,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Bisi Bele Bath": {
+    "category": "State Vegetarian",
+    "state": "Karnataka",
+    "calories": 145,
+    "protein": 8.6,
+    "carbs": 19.17,
+    "fat": 4.31,
+    "fibre": 7.5,
+    "serving": "100 g"
+  },
+  "Kori Gassi (Chicken Curry)": {
+    "category": "State Non-Vegetarian",
+    "state": "Karnataka",
+    "calories": 143,
+    "protein": 13.6,
+    "carbs": 3.9,
+    "fat": 7.8,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Baati Chokha": {
+    "category": "State Vegetarian",
+    "state": "Uttar Pradesh",
+    "calories": 185,
+    "protein": 5.5,
+    "carbs": 31,
+    "fat": 4.5,
+    "fibre": 4,
+    "serving": "100 g"
+  },
+  "Tehri": {
+    "category": "State Vegetarian",
+    "state": "Uttar Pradesh",
+    "calories": 130,
+    "protein": 2.69,
+    "carbs": 28.17,
+    "fat": 0.28,
+    "fibre": 0.4,
+    "serving": "100 g"
+  },
+  "Nimona": {
+    "category": "State Vegetarian",
+    "state": "Uttar Pradesh",
+    "calories": 84,
+    "protein": 5.36,
+    "carbs": 15.63,
+    "fat": 0.22,
+    "fibre": 5.5,
+    "serving": "100 g"
+  },
+  "Chicken Korma": {
+    "category": "State Non-Vegetarian",
+    "state": "Uttar Pradesh",
+    "calories": 143,
+    "protein": 13.6,
+    "carbs": 3.9,
+    "fat": 7.8,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Rajma Gogji": {
+    "category": "State Vegetarian",
+    "state": "Jammu & Kashmir",
+    "calories": 127,
+    "protein": 8.67,
+    "carbs": 22.8,
+    "fat": 0.5,
+    "fibre": 6.4,
+    "serving": "100 g"
+  },
+  "Haak Saag": {
+    "category": "State Vegetarian",
+    "state": "Jammu & Kashmir",
+    "calories": 23,
+    "protein": 2.97,
+    "carbs": 3.75,
+    "fat": 0.26,
+    "fibre": 2.4,
+    "serving": "100 g"
+  },
+  "Rogan Josh": {
+    "category": "State Non-Vegetarian",
+    "state": "Jammu & Kashmir",
+    "calories": 182,
+    "protein": 14.1,
+    "carbs": 4.2,
+    "fat": 12,
+    "fibre": 0.7,
+    "serving": "100 g"
+  },
+  "Khar": {
+    "category": "State Vegetarian",
+    "state": "Assam",
+    "calories": 65,
+    "protein": 2,
+    "carbs": 10,
+    "fat": 1.8,
+    "fibre": 2.5,
+    "serving": "100 g"
+  },
+  "Black Rice": {
+    "category": "State Vegetarian",
+    "state": "Assam",
+    "calories": 130,
+    "protein": 2.69,
+    "carbs": 28.17,
+    "fat": 0.28,
+    "fibre": 0.4,
+    "serving": "100 g"
+  },
+  "Masor Tenga (Sour Fish Curry)": {
+    "category": "State Non-Vegetarian",
+    "state": "Assam",
+    "calories": 117,
+    "protein": 12.7,
+    "carbs": 4.1,
+    "fat": 5.2,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Goan Fish Curry": {
+    "category": "State Non-Vegetarian",
+    "state": "Goa",
+    "calories": 117,
+    "protein": 12.7,
+    "carbs": 4.1,
+    "fat": 5.2,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Chicken Cafreal (Goan Chicken Curry)": {
+    "category": "State Non-Vegetarian",
+    "state": "Goa",
+    "calories": 179,
+    "protein": 25,
+    "carbs": 2,
+    "fat": 7,
+    "fibre": 0.3,
+    "serving": "100 g"
+  },
+  "Xacuti": {
+    "category": "State Non-Vegetarian",
+    "state": "Goa",
+    "calories": 143,
+    "protein": 13.6,
+    "carbs": 3.9,
+    "fat": 7.8,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Chole Kulche": {
+    "category": "State Vegetarian",
+    "state": "Delhi",
+    "calories": 164,
+    "protein": 8.86,
+    "carbs": 27.42,
+    "fat": 2.59,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Paneer Tikka": {
+    "category": "State Vegetarian",
+    "state": "Delhi",
+    "calories": 299,
+    "protein": 15.86,
+    "carbs": 22.46,
+    "fat": 15.52,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Dalma": {
+    "category": "State Vegetarian",
+    "state": "Odisha",
+    "calories": 145,
+    "protein": 8.6,
+    "carbs": 19.17,
+    "fat": 4.31,
+    "fibre": 7.5,
+    "serving": "100 g"
+  },
+  "Santula": {
+    "category": "State Vegetarian",
+    "state": "Odisha",
+    "calories": 35,
+    "protein": 1.5,
+    "carbs": 7,
+    "fat": 0.3,
+    "fibre": 2.5,
+    "serving": "100 g"
+  },
+  "Machha Besara (Mustard Fish Curry)": {
+    "category": "State Non-Vegetarian",
+    "state": "Odisha",
+    "calories": 117,
+    "protein": 12.7,
+    "carbs": 4.1,
+    "fat": 5.2,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Litti Chokha": {
+    "category": "State Vegetarian",
+    "state": "Bihar",
+    "calories": 220,
+    "protein": 7.5,
+    "carbs": 35,
+    "fat": 5.5,
+    "fibre": 6,
+    "serving": "100 g"
+  },
+  "Sattu Paratha": {
+    "category": "State Vegetarian",
+    "state": "Bihar",
+    "calories": 299,
+    "protein": 7.9,
+    "carbs": 46.4,
+    "fat": 9.2,
+    "fibre": 9.7,
+    "serving": "100 g"
+  },
+  "Champaran Chicken": {
+    "category": "State Non-Vegetarian",
+    "state": "Bihar",
+    "calories": 143,
+    "protein": 13.6,
+    "carbs": 3.9,
+    "fat": 7.8,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Bhutte Ka Kees (Grated Corn Dish)": {
+    "category": "State Vegetarian",
+    "state": "Madhya Pradesh",
+    "calories": 96,
+    "protein": 3.41,
+    "carbs": 21,
+    "fat": 1.5,
+    "fibre": 2.4,
+    "serving": "100 g"
+  },
+  "Dal Bafla": {
+    "category": "State Vegetarian",
+    "state": "Madhya Pradesh",
+    "calories": 205,
+    "protein": 8,
+    "carbs": 30,
+    "fat": 6,
+    "fibre": 5,
+    "serving": "100 g"
+  },
+  "Bajra Roti": {
+    "category": "State Vegetarian",
+    "state": "Haryana",
+    "calories": 240,
+    "protein": 7,
+    "carbs": 44,
+    "fat": 4,
+    "fibre": 5,
+    "serving": "100 g"
+  },
+  "Kadhi Pakora": {
+    "category": "State Vegetarian",
+    "state": "Haryana",
+    "calories": 135,
+    "protein": 4.5,
+    "carbs": 12,
+    "fat": 7.5,
+    "fibre": 1.8,
+    "serving": "100 g"
+  },
+  "Besan Chila (Gram Flour Pancake)": {
+    "category": "State Vegetarian",
+    "state": "Chhattisgarh",
+    "calories": 196,
+    "protein": 5.2,
+    "carbs": 30.9,
+    "fat": 5.9,
+    "fibre": 1.8,
+    "serving": "100 g"
+  },
+  "Farra": {
+    "category": "State Vegetarian",
+    "state": "Chhattisgarh",
+    "calories": 165,
+    "protein": 6,
+    "carbs": 31,
+    "fat": 1.5,
+    "fibre": 3.5,
+    "serving": "100 g"
+  },
+  "Mutton Curry": {
+    "category": "State Non-Vegetarian",
+    "state": "Chhattisgarh",
+    "calories": 182,
+    "protein": 14.1,
+    "carbs": 4.2,
+    "fat": 12,
+    "fibre": 0.7,
+    "serving": "100 g"
+  },
+  "Dhuska": {
+    "category": "State Vegetarian",
+    "state": "Jharkhand",
+    "calories": 245,
+    "protein": 6.5,
+    "carbs": 32,
+    "fat": 10,
+    "fibre": 3,
+    "serving": "100 g"
+  },
+  "Rugra": {
+    "category": "State Vegetarian",
+    "state": "Jharkhand",
+    "calories": 55,
+    "protein": 4.5,
+    "carbs": 7,
+    "fat": 0.8,
+    "fibre": 2.5,
+    "serving": "100 g"
+  },
+  "Jharkhand Chicken Curry": {
+    "category": "State Non-Vegetarian",
+    "state": "Jharkhand",
+    "calories": 143,
+    "protein": 13.6,
+    "carbs": 3.9,
+    "fat": 7.8,
+    "fibre": 0.6,
+    "serving": "100 g"
+  },
+  "Madra (Yogurt Chickpea Curry)": {
+    "category": "State Vegetarian",
+    "state": "Himachal Pradesh",
+    "calories": 164,
+    "protein": 8.86,
+    "carbs": 27.42,
+    "fat": 2.59,
+    "fibre": 7.6,
+    "serving": "100 g"
+  },
+  "Bhey": {
+    "category": "State Vegetarian",
+    "state": "Himachal Pradesh",
+    "calories": 75,
+    "protein": 2.5,
+    "carbs": 15,
+    "fat": 0.5,
+    "fibre": 4,
+    "serving": "100 g"
+  },
+  "Chha Gosht (Yogurt Mutton Curry)": {
+    "category": "State Non-Vegetarian",
+    "state": "Himachal Pradesh",
+    "calories": 182,
+    "protein": 14.1,
+    "carbs": 4.2,
+    "fat": 12,
+    "fibre": 0.7,
+    "serving": "100 g"
+  },
+  "Kafuli (Spinich Fenugreek Curry)": {
+    "category": "State Vegetarian",
+    "state": "Uttarakhand",
+    "calories": 23,
+    "protein": 2.97,
+    "carbs": 3.75,
+    "fat": 0.26,
+    "fibre": 2.4,
+    "serving": "100 g"
+  },
+  "Chainsoo (Rosted Black Gram Curry)": {
+    "category": "State Vegetarian",
+    "state": "Uttarakhand",
+    "calories": 132,
+    "protein": 8.86,
+    "carbs": 23.71,
+    "fat": 0.54,
+    "fibre": 8.7,
+    "serving": "100 g"
+  },
+  "Bhatt Ki Churkani (Black Soyabean Curry)": {
+    "category": "State Vegetarian",
+    "state": "Uttarakhand",
+    "calories": 172,
+    "protein": 16.64,
+    "carbs": 9.93,
+    "fat": 8.97,
+    "fibre": 6,
+    "serving": "100 g"
+  },
+  "Axone (Fermented Soyabean Dish)": {
+    "category": "State Vegetarian",
+    "state": "Nagaland",
+    "calories": 165,
+    "protein": 12,
+    "carbs": 10,
+    "fat": 8,
+    "fibre": 4,
+    "serving": "100 g"
+  },
+  "Smoked Pork": {
+    "category": "State Non-Vegetarian",
+    "state": "Nagaland",
+    "calories": 541,
+    "protein": 37.04,
+    "carbs": 1.43,
+    "fat": 41.78,
+    "fibre": 0,
+    "serving": "100 g"
+  },
+  "Eromba (Mashed Vegetable Chilli Dish)": {
+    "category": "State Vegetarian",
+    "state": "Manipur",
+    "calories": 90,
+    "protein": 2,
+    "carbs": 17,
+    "fat": 1.2,
+    "fibre": 3.5,
+    "serving": "100 g"
+  },
+  "Kangshoi (Vegetable Stew)": {
+    "category": "State Vegetarian",
+    "state": "Manipur",
+    "calories": 35,
+    "protein": 1.5,
+    "carbs": 7,
+    "fat": 0.3,
+    "fibre": 2.5,
+    "serving": "100 g"
+  },
+  "Jadoh (Rice and Pork Dish)": {
+    "category": "State Non-Vegetarian",
+    "state": "Meghalaya",
+    "calories": 195,
+    "protein": 10,
+    "carbs": 22,
+    "fat": 7.5,
+    "fibre": 1.5,
+    "serving": "100 g"
+  }
+}

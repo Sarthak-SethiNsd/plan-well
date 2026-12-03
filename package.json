@@ -1,11 +1,13 @@
 {
   "name": "plan-well-meal-planner",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Plan Well 7-Day Indian Meal Planner for Weight Loss",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "lint": "next lint",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "firebase": "^12.15.0",

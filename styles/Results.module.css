@@ -28,10 +28,6 @@
 .mealCard { background:var(--meal-card); border:1px solid #e7e2d9; border-radius:10px; overflow:hidden; }
 .mealHeader { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 16px; background:#fff; border-bottom:1px solid #eee8df; }
 .mealName { font-weight:800; font-size:0.95rem; color:var(--text-dark); }
-.mealHeaderActions { display:flex; align-items:center; gap:10px; }
-.mealBudget { font-size:0.76rem; color:var(--text-soft); font-weight:700; white-space:nowrap; }
-.swapBtn { border:1px solid var(--sage-mid); background:var(--accent); color:#fff; border-radius:999px; padding:6px 12px; font:inherit; font-size:0.78rem; font-weight:800; cursor:pointer; }
-.swapBtn:hover { background:#1f3026; }
 .mealItems { padding:10px 16px; display:flex; flex-direction:column; gap:6px; }
 .foodRow { display:flex; align-items:center; justify-content:space-between; gap:8px; }
 .foodName { font-size:0.9rem; color:var(--text-dark); font-weight:600; min-width:0; overflow-wrap:break-word; }
@@ -63,7 +59,24 @@
 .reEvalNote strong { color:#7d5410; }
 
 .refTableSection { display:flex; flex-direction:column; gap:12px; }
+.refTableTitle { color:#fff; }
 .refTableNote { font-size:0.825rem; color:#fff; opacity:0.9; }
+
+.groceryCard { background:var(--card); border:1px solid var(--border); border-radius:15px; padding:24px 28px; display:flex; flex-direction:column; gap:16px; box-shadow:0 12px 28px rgba(15,43,28,0.12); }
+.groceryHeader { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+.grocerySub { font-size:0.84rem; color:var(--text-soft); margin-top:4px; }
+.copyListBtn { border:1px solid var(--border); background:var(--accent-soft); color:var(--text-dark); border-radius:999px; padding:8px 16px; font:inherit; font-size:0.84rem; font-weight:800; cursor:pointer; transition:background 0.15s,transform 0.15s; white-space:nowrap; }
+.copyListBtn:hover { background:#dce9e0; transform:translateY(-1px); }
+.groceryGrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+.groceryGroup { background:var(--meal-card); border:1px solid #e7e2d9; border-radius:10px; padding:14px 16px; display:flex; flex-direction:column; gap:10px; }
+.groceryGroupTitle { font-size:0.82rem; font-weight:800; text-transform:uppercase; letter-spacing:0.04em; color:var(--accent); border-bottom:1px solid #e7e2d9; padding-bottom:6px; }
+.groceryItems { list-style:none; display:flex; flex-direction:column; gap:6px; }
+.groceryItemRow { display:flex; align-items:center; justify-content:space-between; gap:10px; font-size:0.86rem; color:var(--text-dark); }
+.groceryItemName { font-weight:600; min-width:0; overflow-wrap:break-word; }
+.groceryItemQty { font-weight:800; white-space:nowrap; color:var(--text-dark); }
+
+.saveWarning { display:flex; gap:12px; align-items:center; background:#fff7e5; border:1px solid #f1d18f; border-radius:12px; padding:14px 18px; font-size:0.86rem; color:#7d5410; font-weight:600; }
+.pdfError { text-align:center; color:#ffd7d2; background:rgba(180,35,24,0.28); border:1px solid rgba(255,215,210,0.45); border-radius:10px; padding:10px 14px; font-size:0.875rem; font-weight:700; }
 .tableWrapper { overflow-x:auto; border-radius:12px; border:1px solid var(--border); background:#fff; }
 .refTable { width:100%; border-collapse:collapse; font-size:0.825rem; }
 .refTable th { padding:10px 14px; background:var(--accent-soft); color:var(--text-dark); font-weight:800; text-align:left; white-space:nowrap; border-bottom:1px solid var(--border); font-size:0.75rem; text-transform:uppercase; letter-spacing:0.4px; }
@@ -103,7 +116,6 @@
   .weeklyHeader, .weeklyMacroRow { grid-template-columns:minmax(78px,1.2fr) minmax(62px,1fr) minmax(78px,1fr) minmax(78px,1fr); font-size:0.72rem; overflow-wrap:anywhere; }
   .dayHeader { padding:14px 16px; }
   .mealHeader { align-items:flex-start; flex-direction:column; }
-  .mealHeaderActions { width:100%; justify-content:space-between; }
   .mealTotals { font-size:0.72rem; }
   .refTable { font-size:0.75rem; }
   .refTable th, .refTable td { padding:7px 10px; }

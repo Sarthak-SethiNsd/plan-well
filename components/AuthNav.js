@@ -18,8 +18,18 @@ export default function AuthNav({ user, loading, isConfigured, onSignIn, onSignO
       }
     }
 
+    function handleKeyDown(event) {
+      if (event.key === 'Escape') {
+        setProfileOpen(false)
+      }
+    }
+
     document.addEventListener('mousedown', handleClickOutside)
-    return () => document.removeEventListener('mousedown', handleClickOutside)
+    document.addEventListener('keydown', handleKeyDown)
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside)
+      document.removeEventListener('keydown', handleKeyDown)
+    }
   }, [])
 
   async function handleAuth(action) {

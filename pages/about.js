@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import Link from 'next/link'
 import AboutSection from '../components/AboutSection'
 import AuthNav from '../components/AuthNav'
 import aboutContent from '../data/about.json'
@@ -20,10 +21,10 @@ export default function About() {
       <div className={homeStyles.page}>
         <header className={homeStyles.header}>
           <div className={homeStyles.headerInner}>
-            <a href="/" className={homeStyles.logo}>
+            <Link href="/" className={homeStyles.logo}>
               <span className={homeStyles.logoIcon}>🥗</span>
               <span className={homeStyles.logoText}>Plan Well</span>
-            </a>
+            </Link>
             <AuthNav
               user={auth.user}
               loading={auth.loading}
